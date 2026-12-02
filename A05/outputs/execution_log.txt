@@ -1,0 +1,9 @@
+ Symbol Rows  Close    SMA20    EMA12       MACD    Signal    RSI14
+   AAPL  122 205.17 200.6570 201.0991 -0.3142876 -1.021128 56.80289
+   MSFT  122 497.41 478.5495 486.5851 12.9600481 12.584515 77.73226
+    JPM  122 289.91 272.8855 279.7394  7.3896326  5.842701 77.50778
+ Population_SD Regression_slope Buy_signals Sell_signals
+      17.50398      -0.03970145           2            7
+      36.21755       1.84574042           1           40
+      16.60090       1.31481791           1           30
+Final Close > SMA20 and RSI14 < 70: AAPL 

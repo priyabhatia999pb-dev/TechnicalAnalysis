@@ -1,0 +1,39 @@
+PASS SMA known windows 
+PASS SMA period one 
+PASS SMA missing window 
+PASS SMA insufficient 
+PASS SMA invalid period 
+PASS EMA recurrence 
+PASS EMA singleton 
+PASS EMA missing input 
+PASS MACD line 
+PASS MACD signal 
+PASS MACD histogram 
+PASS MACD period order 
+PASS Population deviation 
+PASS Constant deviation 
+PASS Singleton deviation 
+PASS Deviation empty 
+PASS Regression slope 
+PASS Regression intercept 
+PASS Regression literal subset 
+PASS Regression offset 
+PASS Regression excessive length 
+PASS Regression invalid subset 
+PASS RSI seed and Wilder update 
+PASS RSI increasing 
+PASS RSI falling 
+PASS RSI flat 
+PASS RSI short input 
+PASS StochRSI K normalization 
+PASS StochRSI D 
+PASS StochRSI zero range 
+PASS StochRSI smoothing length 
+PASS Crossover directions 
+PASS Crossunder strings 
+PASS Crossover singleton 
+PASS Crossunder empty 
+PASS Crossover missing values 
+PASS Unequal crossing arrays 
+PASS Crossunder infinity 
+TOTAL: 38 checks passed

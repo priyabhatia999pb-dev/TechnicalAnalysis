@@ -1,0 +1,1 @@
+2463 indicator cells and three population deviations match R; all dates align.
